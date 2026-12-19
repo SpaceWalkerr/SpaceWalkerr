@@ -44,9 +44,9 @@ I'm **Suraj Nandan**, a full-stack and AI engineer from Kishanganj, India, study
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SpaceWalkerr/SpaceWalkerr/main/assets/panels/h-oped-dark.svg" /><img width="100%" src="https://raw.githubusercontent.com/SpaceWalkerr/SpaceWalkerr/main/assets/panels/h-oped.svg" alt="Section C · The Op-Ed — latest from the writing desk" /></picture>
 
 <!-- OPED:START -->
+- **[I Spent Six Years Losing to My Phone. So I Wrote the Book I Needed at Thirteen.](https://surajnandan.in/blog/why-i-wrote-unscrolled)** · <sub>Dec 2026</sub><br/><sub>A free Jio SIM in Class 7, a lockdown binge that cost me JEE, and a heartbreak at SRM. Why I wrote Unscrolled, and what is inside it.</sub>
 - **[Building CardBridge: An Escrow-Powered Card Discount Marketplace](https://surajnandan.in/blog/building-cardbridge)** · <sub>Aug 2026</sub><br/><sub>How I built a card-discount marketplace where the rules live in Postgres: a trigger-enforced escrow state machine, an immutable event log, KYC tiers,…</sub>
 - **[GigShield: Parametric Income Insurance for Gig Workers](https://surajnandan.in/blog/gigshield-parametric-insurance)** · <sub>Apr 2026</sub><br/><sub>What our team of three built for delivery riders who lose a day's pay to rain or bad air — and the trigger engine, payout lifecycle and fraud checks…</sub>
-- **[Designing "The Press": A Newspaper-Themed Design System](https://surajnandan.in/blog/press-design-system)** · <sub>Jun 2025</sub><br/><sub>Behind the scenes of the design system powering this portfolio — brutalist punch meets newspaper soul with atelier polish.</sub>
 <!-- OPED:END -->
 
 <sub>Updated daily from the <a href="https://surajnandan.in/rss.xml">RSS feed</a>.</sub>
