@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="214" viewBox="0 0 830 214" role="img" aria-label="Languages across Suraj Nandan's repositories: TypeScript 59%, JavaScript 35%, Python 3.9%, PLpgSQL 1.7%, Java 0.5%">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="214" viewBox="0 0 830 214" role="img" aria-label="Languages across Suraj Nandan's repositories: TypeScript 58%, JavaScript 37%, Python 3.7%, PLpgSQL 1.6%, Java 0.5%">
   <rect width="830" height="214" fill="#e9e4d6"/>
   <line x1="20" y1="22" x2="810" y2="22" stroke="#17171a" stroke-width="1.5"/>
   <line x1="20" y1="26" x2="810" y2="26" stroke="#17171a" stroke-width="1.5"/>
   <text x="20" y="46" fill="#8a2a2a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.6">TYPE SPECIMEN · LANGUAGES ON FILE</text>
   <text x="810" y="46" fill="#57534a" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" text-anchor="end">by bytes of code, across my own repositories</text>
   <line x1="20" y1="56" x2="810" y2="56" stroke="#17171a" stroke-width="1"/>
-  <rect x="20.0" y="78" width="467.4" height="16" fill="#17171a"><title>TypeScript 59%</title></rect><rect x="487.4" y="78" width="274.7" height="16" fill="#8a2a2a"><title>JavaScript 35%</title></rect><rect x="762.1" y="78" width="30.8" height="16" fill="#c6392b"><title>Python 3.9%</title></rect><rect x="792.9" y="78" width="13.2" height="16" fill="#57534a"><title>PLpgSQL 1.7%</title></rect><rect x="806.2" y="78" width="3.8" height="16" fill="#b07c62"><title>Java 0.5%</title></rect>
+  <rect x="20.0" y="78" width="454.9" height="16" fill="#17171a"><title>TypeScript 58%</title></rect><rect x="474.9" y="78" width="289.5" height="16" fill="#8a2a2a"><title>JavaScript 37%</title></rect><rect x="764.4" y="78" width="29.3" height="16" fill="#c6392b"><title>Python 3.7%</title></rect><rect x="793.8" y="78" width="12.6" height="16" fill="#57534a"><title>PLpgSQL 1.6%</title></rect><rect x="806.3" y="78" width="3.7" height="16" fill="#b07c62"><title>Java 0.5%</title></rect>
   <rect x="20" y="120" width="10" height="10" fill="#17171a"/>
   <text x="36" y="130" fill="#17171a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">TYPESCRIPT</text>
-  <text x="20" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">59%</text><rect x="178" y="120" width="10" height="10" fill="#8a2a2a"/>
+  <text x="20" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">58%</text><rect x="178" y="120" width="10" height="10" fill="#8a2a2a"/>
   <text x="194" y="130" fill="#17171a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">JAVASCRIPT</text>
-  <text x="178" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">35%</text><rect x="336" y="120" width="10" height="10" fill="#c6392b"/>
+  <text x="178" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">37%</text><rect x="336" y="120" width="10" height="10" fill="#c6392b"/>
   <text x="352" y="130" fill="#17171a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">PYTHON</text>
-  <text x="336" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">3.9%</text><rect x="494" y="120" width="10" height="10" fill="#57534a"/>
+  <text x="336" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">3.7%</text><rect x="494" y="120" width="10" height="10" fill="#57534a"/>
   <text x="510" y="130" fill="#17171a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">PLPGSQL</text>
-  <text x="494" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">1.7%</text><rect x="652" y="120" width="10" height="10" fill="#b07c62"/>
+  <text x="494" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">1.6%</text><rect x="652" y="120" width="10" height="10" fill="#b07c62"/>
   <text x="668" y="130" fill="#17171a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">JAVA</text>
   <text x="652" y="164" fill="#17171a" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="900" font-size="26" letter-spacing="-1">0.5%</text>
   <rect x="0" y="209" width="830" height="5" fill="#8a2a2a"/>
